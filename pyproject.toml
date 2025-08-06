@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "linebot"
+version = "0.1.0"
+description = ""
+authors = ["jimmy Huang <jimmy19979@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+numpy = "^2.3.1"
+line-bot-sdk = "^3.17.1"
+requests = "^2.32.4"
+python-dotenv = "^1.1.1"
+geopy = "^2.4.1"
+flask = "^3.1.1"
+googlemaps = "^4.10.0"
+google-genai = "^1.27.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
